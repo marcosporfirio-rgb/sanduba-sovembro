@@ -1,0 +1,6 @@
+{
+  "name": "Sanduba Secreto — Dashboard de Performance Digital",
+  "description": "Dashboard executivo de marketing e vendas para análise de campanhas de Meta Ads, ROI/ROAS, criativos e simulador de crescimento da hamburgueria Sanduba Secreto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
